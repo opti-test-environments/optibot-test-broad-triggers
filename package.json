@@ -1,0 +1,12 @@
+{
+  "name": "optibot-test-broad-triggers",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test.js",
+    "lint": "echo 'Lint passed'",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
